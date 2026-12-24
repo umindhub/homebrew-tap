@@ -1,6 +1,6 @@
 cask "apppad" do
-  version "1.8.5"
-  sha256 "ddc44bfeebc35bd195ab18385c9571faca20dbc4eaadde89d588e5209ab7139c"
+  version "1.8.6"
+  sha256 "ac472f0059eb9443bd23872db90912e48b4f35b059d50b3215d8d770851d58fb"
 
   url "https://github.com/umindhub/AppPad/releases/download/v#{version}/AppPad-#{version}.dmg"
   name "AppPad"
