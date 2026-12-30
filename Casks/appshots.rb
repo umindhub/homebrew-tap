@@ -1,6 +1,6 @@
 cask "appshots" do
-  version "1.0.1"
-  sha256 "e19a7a8df6f9c4d8acef021485531a01d143049c13b53adf09f489ca74c5f8fd"
+  version "1.0.2"
+  sha256 "cccba94c977e07ac2c1431d5f8698be46407b2d1764c63d666b61f2b8e12122e"
 
   url "https://github.com/umindhub/AppShots/releases/download/v#{version}/AppShots-#{version}.dmg"
   name "AppShots"
